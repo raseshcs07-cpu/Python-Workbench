@@ -333,3 +333,20 @@ txt = "The rain in Spain"
 x = re.search("Spain", txt)
 # Print the span
 print(x.span())
+
+import re 
+m = re.match(r'(\w)@(\w+)\.(\w+)','username@hackerrank.com')
+m.group(0)
+
+m.group(1)
+ 
+m.group(2)
+
+m.group(3)
+
+m.group(1,2,3)
+
+m.groups()
+
+m = re.match(r'(?P<user>\w+)@(?P<website>)\w+)\.(?P<extension>\w+)','myname@hackerrank.com')
+m.groupdict()
