@@ -129,9 +129,38 @@ class MyHTMLParser(HTMLParser):
         if data != '\n':
             print(">>> Data")
             print(data)
-    
-    
 
+n = int(input())
+
+html = ""
+for i in range(n):
+    html += input() + '\n'
+
+parser = MyHTMLParser()
+parser.feed(html)
+
+
+
+
+from html.parser import HTMLParser
+
+class MyHTMLParser(HTMLParser):
+
+      def handle_starttag(self, tag, attrs):
+        print(tag)
+
+        for attr, value in attrs:
+            print("->", attr, ">", value)
+            
+      def handle_endtag(self, tag):
+        pass
+
+      def handle_startendtag(self, tag, attrs):
+         print(tag)
+ 
+         for attr, value in attrs:
+            print("->", attr, ">", value)
+      
 n = int(input())
 
 html = ""
