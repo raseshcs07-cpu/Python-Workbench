@@ -169,4 +169,3 @@ for i in range(n):
 
 parser = MyHTMLParser()
 parser.feed(html)
-
