@@ -6,7 +6,7 @@
 def greeting(name):
   print("Hello, " + name)
 
-import modules
+import Lists.Modules.modules as modules
 modules.greeting("Jonathan")
 
 
@@ -17,13 +17,13 @@ person1 = {
   "country": "Norway"
 }
 
-import modules
+import Lists.Modules.modules as modules
 a = modules.person1["age"]
 print(a)
 
 # You can name the module file whatever you like, but it must have the file extension .py
 # You can create an alias when you import a module, by using the as keyword:
-import modules as mx
+import Lists.Modules.modules as mx
 a = mx.person1["country"]
 print(a)
 
@@ -46,7 +46,7 @@ person1 = {
   "country": "Norway"
 }
 
-from modules import person1
+from Lists.Modules.modules import person1
 print(person1["age"])
 
 
