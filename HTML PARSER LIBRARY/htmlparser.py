@@ -175,3 +175,35 @@ parser.feed(html)
 
 
 # HTML LIBRARY
+
+
+
+
+from html.parser import HTMLParser
+
+class MyParser(HTMLParser):
+
+    def handle_starttag(self, tag, attrs):
+        print("Start tag:", tag)
+
+    def handle_endtag(self, tag):
+        print("End tag:", tag)
+
+html = "<html><body><h1>Hello</h1></body></html>"
+
+parser = MyParser()
+parser.feed(html)
+
+
+
+
+
+import re
+
+text = "<h1>Hello</h1>"
+
+start = re.findall(r"<(\w+)>", text)
+end = re.findall(r"</(\w+)>", text)
+
+print("Start Tags:", start)
+print("End Tags:", end)
